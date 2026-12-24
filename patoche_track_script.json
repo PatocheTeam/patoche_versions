@@ -1,0 +1,14 @@
+[
+    {
+        "version": "2.0.0",
+        "changes": [
+            "Full rewrite of the script",
+            "New control panel with the circuit map, the start lights and a live status",
+            "Players arriving on site now see the installed layout, the drift props and the lights",
+            "Access can be limited by job, gang, character, item or ACE permission",
+            "qb-target support fixed",
+            "Security and performance improvements",
+            "New config files: do not reuse the old ones"
+        ]
+    }
+]
