@@ -1,0 +1,16 @@
+[
+    {
+        "version": "2.1.0",
+        "changes": [
+            "Full rewrite of the script",
+            "New shop menu with pictures of every club and ball",
+            "New leaderboard with a player search and your own position",
+            "New score card, power bar and leave confirmation",
+            "A shot hitting another player is no longer counted",
+            "The menu can be reopened during a game to change the mode, club or ball",
+            "Bridge rewritten: framework, target, notifications and TextUI can be adapted",
+            "Security and performance improvements",
+            "New config files: do not reuse the old ones"
+        ]
+    }
+]
