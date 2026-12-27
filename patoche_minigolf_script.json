@@ -1,16 +1,32 @@
 [
     {
         "version": "2.1.0",
-        "changes": [
-            "Full rewrite of the script",
-            "New shop menu with pictures of every club and ball",
-            "New leaderboard with a player search and your own position",
-            "New score card, power bar and leave confirmation",
-            "A shot hitting another player is no longer counted",
-            "The menu can be reopened during a game to change the mode, club or ball",
-            "Bridge rewritten: framework, target, notifications and TextUI can be adapted",
-            "Security and performance improvements",
-            "New config files: do not reuse the old ones"
-        ]
+        "changes": {
+            "new": [
+                "Shop menu with pictures of every club and ball, replacing the 3D preview",
+                "Leaderboard window replacing the context menus, with a live player search (accents ignored) and your own position",
+                "Confirmation window before leaving a game",
+                "Leaving the course during a hole pauses it in point mode: come back to resume where you were",
+                "A shot hitting another player is no longer counted: the ball goes back and you replay",
+                "Update check in the server console"
+            ],
+            "improvements": [
+                "Full rewrite of the script",
+                "Score card and power bar redesigned in the same theme as the shop",
+                "Responsive interface: works at any screen resolution",
+                "Notifications and TextUI use the minigolf theme",
+                "The player is no longer made invisible to open the shop",
+                "\"My best score\" removed: your record is shown in the leaderboard",
+                "Interaction distance and key moved to the config, shared by target and TextUI",
+                "Bridge rewritten: framework, target, notifications and TextUI can be adapted",
+                "Security and performance improvements"
+            ],
+            "fixes": [
+                "The swing sound was missing on the first shot"
+            ],
+            "important": [
+                "New config files: do not reuse the old ones"
+            ]
+        }
     }
 ]
